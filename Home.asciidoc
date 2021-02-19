@@ -1,0 +1,24 @@
+# ------------------- Manual del frontend de IsoTracker-v2 --------------------------
+
+El frontend de la nueva versión de IsoTracker consta de tres ventanas: welcome, home e isocontrol.
+
+## Welcome
+
+Página sencilla que actúa como portada de isotracker. Es idéntica a la original, formada por una gran imagen de fondo y un botón de login en la esquina superior derecha.
+
+## Home
+
+Su función es enlazar todas las aplicaciones de Technip en una lista haciendo que el usuario pueda acceder a cualquiera de ellas con un click des de un mismo lugar. También es idéntica a la original, con el menú en el centro que muestra el progreso de cada aplicación.
+
+## IsoControl
+
+Esta ventana es una unión de todas las páginas que conforman IsoControl en la primera versión de IsoTracker. El header no ha cambiado y la tabla de status tampoco, pero ahora se muestra el progreso en formato de tabla encima de la tabla de status.
+
+Justo a su izquierda están los botones de historial y de estado, que hacen cambiar la datatable del centro para mostrar su respectiva información. 
+La datatable consta, en la esquina superior izquierda, de un desplegable para escoger el número de entradas que se muestra por página. Cada columna de la página dispone de un filtro de texto y un sorter para visualizar los datos de la forma que el usuario elija. Abajo a la izquierda se muestra la cantidad total de elementos que contiene la tabla, y abajo a la derecha se encuentra la paginación.
+
+A continuación de la tabla se muestran los botones de acción y la caja de comentarios. Esta sección varia en función de la tabla que se está mostrando y permiten modificar la misma.
+
+Finalmente, en la parte inferior de la página, hay una seria de botones que permiten navegar entre las diferentes datatables, las cuales representan las diferentes partes del proceso de producción de un producto de Technip.
+
+---------------------------------------------------------------------------------
